@@ -1,0 +1,28 @@
+{
+  "pieces": [
+    {
+      "label": "Warm-up",
+      "distance_m": 1000,
+      "time_s": 252,
+      "spm": 20
+    },
+    {
+      "label": "Piece 1",
+      "distance_m": 2000,
+      "time_s": 438,
+      "spm": 28
+    },
+    {
+      "label": "Piece 2",
+      "distance_m": 2000,
+      "time_s": 446,
+      "spm": 29
+    },
+    {
+      "label": "Cool-down",
+      "distance_m": 1000,
+      "time_s": 258,
+      "spm": 19
+    }
+  ]
+}
